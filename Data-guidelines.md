@@ -19,9 +19,22 @@ coordinateUncertaintyInMeters | Share if available
 
  with a single record that designates the tagging of the animal as basisOfRecord:HumanObservation to delineate the point in time that the animal was in hand. Future detections of the animal by stations will be designated basisOfRecord:MachineObservation.
 
+coordinateUncertaintyInMeters important to include - yes but never have that information, no way to make an educated guess about the upper limit because of the environmental variables affecting the range. Measurements are done on individual studies but it’s pretty much impossible to do for multiple studies.
+
 # Event Core 
-eventID, maximumDepthInMeters, minimumDepthInMeters, decimalLatitude, decimalLongitude, footprintWKT, modified, eventDate, geodeticDatum, locationID (not equivalent to collectionCode), 
+Term | Status
+--- | :---
+eventID | Required
+eventDate | Required
+decimalLatitude & decimalLongitude | Required
+geodeticDatum | Required
+locationID | Strongly Recommended
+maximumDepthInMeters & minimumDepthInMeters | Strongly Recommended
+footprintWKT | Share if available
+modified | Share if available
+
 eventDate would be a range in the case of acoustic telemetry
+
 Recommendation is to have a reduced (minimum number required) number of events- not necessarily creating one to one relationships between occurrences and events
 
 coordinateUncertaintyInMeters important to include - yes but never have that information, no way to make an educated guess about the upper limit because of the environmental variables affecting the range. Measurements are done on individual studies but it’s pretty much impossible to do for multiple studies.
