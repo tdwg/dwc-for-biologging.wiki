@@ -13,11 +13,13 @@ https://members.oceantrack.org/project?ccode=NSBS
 
 ***
 
-Individual animals are implanted with coded acoustic pingers that can be individually identified by acoustic receivers according to the pattern of their transmission.
+Data Sources:
 
-Acoustic receivers are deployed at stationary locations to detect the presence of these tags, and information including their location, instrument model and serial number, and names for the station at which they are deployed are recorded.
+**Tagging Events:** Individual animals are implanted with coded acoustic pingers that can be individually identified by acoustic receivers according to the pattern of their transmission.
 
-Data on the observed pinger codes can subsequently be recovered from these receivers.
+**Receiver Deployments:** Acoustic receivers are deployed at stationary locations to detect the presence of these tags, and information including their location, instrument model and serial number, and names for the station at which they are deployed are recorded.
+
+**Detection Occurrences:** Data on the observed pinger codes can subsequently be recovered from these receivers.
 
 
 # Why this use case?
