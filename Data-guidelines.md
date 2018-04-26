@@ -2,7 +2,7 @@
 
 Term | Status
 --- | :---
-basisOfRecord | Required
+[basisOfRecord](#basisOfRecord) | Required
 occurrenceID | Required
 organismID | Required
 eventDate | Required
@@ -15,7 +15,7 @@ kingdom | Strongly recommended
 taxonRank | Strongly recommended
 coordinateUncertaintyInMeters | Share if available
 
-
+### basisOfRecord
 
  with a single record that designates the tagging of the animal as basisOfRecord:HumanObservation to delineate the point in time that the animal was in hand. Future detections of the animal by stations will be designated basisOfRecord:MachineObservation.
 
