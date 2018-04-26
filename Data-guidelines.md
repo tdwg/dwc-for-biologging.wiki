@@ -49,6 +49,12 @@ Term | Status
 --- | :---
 measurementType | Required
 measurementValue | Required
+measurementUnit | Strongly Recommended
+measurementMethod | Strongly Recommended
+measurementAccuracy | Share if available
+measurementDeterminedDate | Share if available
+measurementDeterminedBy | Share if available
+measurementRemarks | Share if available
 
 
 For HumanObservation occurrence IDs: length, weight, sex, alternative organism ids (color ring codes, wing tag codes, floy tag IDs)
