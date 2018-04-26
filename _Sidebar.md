@@ -1,6 +1,6 @@
-- [Home](https://github.com/tdwg/dwc-for-biologging/wiki)
+- [[Home]]
 - Guidelines
-  - [For data](https://github.com/tdwg/dwc-for-biologging/wiki/Data-guidelines)
-  - [For metadata](https://github.com/tdwg/dwc-for-biologging/wiki/Metadata-guidelines)
+  - [[Data guidelines]]
+  - [[Metadata guidelines]]
 - Use cases
-  - [GPS tracking of birds](https://github.com/tdwg/dwc-for-biologging/wiki/GPS-tracking-of-birds)
+  - [[GPS tracking of birds]]
