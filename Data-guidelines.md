@@ -45,6 +45,12 @@ coordinateUncertaintyInMeters important to include - yes but never have that inf
 `datacenter-specific-ID=station-instrument-serial-deployment#` is OTN’s method
 
 # MeasurementOrFact
+Term | Status
+--- | :---
+measurementType | Required
+measurementValue | Required
+
+
 For HumanObservation occurrence IDs: length, weight, sex, alternative organism ids (color ring codes, wing tag codes, floy tag IDs)
 
 For MachineObservation occurrenceIDs: temperature, depth, etc.
