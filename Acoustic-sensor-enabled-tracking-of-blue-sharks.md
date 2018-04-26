@@ -24,12 +24,11 @@ Data Sources:
 
 # Why this use case?
 
-These blue sharks are highly migratory and are equipped with sensor-enabled tags. This example will apply well to any acoustic tracking project with sensor tags, or projects that are detected across many different receiver deployments.
+This dataset covers a large range both spatially and between other receiver projects and are equipped with sensor-enabled tags. This example will apply well to any acoustic tracking project with sensor tags, or projects that are detected across many different receiver deployments.
 
 
 # Schema
-
-[acoustic telemetry figure here from Daphnis De Pooter's diagrams]
+![acoustic-obis-env-data-schema](https://raw.githubusercontent.com/tdwg/dwc-for-biologging/master/use-cases/Acoustic-sensor-enabled-tracking-of-blue-sharks/acoustic_obis_env_diagram.png)
 
 
 # Darwin Core
