@@ -1,19 +1,18 @@
 # EML Minimum Requirements
-[OBIS](http://www.iobis.org/manual/eml/): 
-* Title
-* Citation
-* Contact (Creator,Metadata Provider, General) 
-* Abstract
 
-GBIF: 
-* Description
-* Type
-* Licence
-* PublishingOrganization
-* BasisOfRecord
-* Citation
+| term | [OBIS](http://www.iobis.org/manual/eml/)  | [GBIF](https://www.gbif.org/data-quality-requirements-occurrences) |
+| ------------- | ------------- | ------------- |
+| title  | required | required | 
+| citation  | required  | strongly recommended |
+| contact (Creator, Metadata Provider, Contact) | required | required
+| abstract| required |
+| description | | required
+| publishing organization ||	required
+| type || required
+| licence || required
+| basis of record || required
 
-# Strongly Recommended
+# Strongly Recommended for Biologging
 * keywordSet
 * coverage (geographic / taxonomic / general)
 * project (title, identifier, funding, studyAreaDescription, designDescription)
