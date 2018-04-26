@@ -4,4 +4,4 @@
   - [[Metadata guidelines]]
 - Use cases
   - [[GPS tracking of birds]]
-  - [[Acoustic / sensor-enabled tracking of blue sharks]]
+  - [[Acoustic sensor-enabled tracking of blue sharks]]
