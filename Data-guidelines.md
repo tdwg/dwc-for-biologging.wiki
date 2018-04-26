@@ -1,5 +1,23 @@
 # Occurrence Core/Extension 
-eventID, occurrenceID, decimalLatitude, decimalLongitude, eventDate, organismID, basisOfRecord, kingdom, taxonRank, samplingProtocol with a single record that designates the tagging of the animal as basisOfRecord:HumanObservation to delineate the point in time that the animal was in hand. Future detections of the animal by stations will be designated basisOfRecord:MachineObservation.
+
+Term | Status
+--- | :---
+basisOfRecord | Required
+occurrenceID | Required
+organismID | Required
+eventDate | Required
+decimalLatitude & decimalLongitude | Required
+geodeticDatum | Required
+scientificName | Required
+eventID | Strongly recommended
+samplingProtocol | Strongly recommended
+kingdom | Strongly recommended
+taxonRank | Strongly recommended
+coordinateUncertaintyInMeters | Share if available
+
+
+
+ with a single record that designates the tagging of the animal as basisOfRecord:HumanObservation to delineate the point in time that the animal was in hand. Future detections of the animal by stations will be designated basisOfRecord:MachineObservation.
 
 # Event Core 
 eventID, maximumDepthInMeters, minimumDepthInMeters, decimalLatitude, decimalLongitude, footprintWKT, modified, eventDate, geodeticDatum, locationID (not equivalent to collectionCode), 
