@@ -5,8 +5,7 @@
 | title  | required | required | 
 | citation  | required  | strongly recommended |
 | contact (Creator, Metadata Provider, Contact) | required | required
-| abstract| required |
-| description | | required
+| abstract/description| required | required
 | publishing organization ||	required
 | type || required
 | licence || required
