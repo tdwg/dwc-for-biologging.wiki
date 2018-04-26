@@ -2,7 +2,7 @@
 
 Term | Status
 --- | :---
-[basisOfRecord](#basisOfRecord) | Required
+[basisOfRecord](#basisofrecord) | Required
 occurrenceID | Required
 organismID | Required
 eventDate | Required
