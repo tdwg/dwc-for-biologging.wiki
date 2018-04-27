@@ -1,4 +1,4 @@
-To be completed by @jdpye
+IN PROGRESS - To be completed by @jdpye
 
 # Introduction
 
@@ -34,11 +34,51 @@ This dataset covers a large range both spatially and between other receiver proj
 # Darwin Core
 
 ## Capture/tagging of animal
+Tagged animals released for future detection should have an Occurrence record representing each capture. Below are some guidelines for how to populate each field of this capture Occurrence.
 
+Term | Usage
+--- | :---
+**[basisOfRecord](#basisofrecord)** | HumanObservation - a human observed the animal in this position
+[occurrenceID](#occurrenceid) | Required
+[organismID](#organismid) | Required
+[eventDate](#eventdate) | Required
+[decimalLatitude & decimalLongitude](#decimallatitude--decimallongitude) | Required
+[geodeticDatum](#geodeticdatum) | Required
+[scientificName](#scientificname) | Required
+[eventID](#eventid) | Strongly recommended
+[samplingProtocol](#samplingprotocol) | Strongly recommended
+[kingdom](#kingdom) | Strongly recommended
+[taxonRank](#taxonrank) | Strongly recommended
+[coordinateUncertaintyInMeters](#coordinateuncertaintyinmeters) | Share if available
 
+The release of the animal would be classified as an Event. Guidance on completing the fields for this 'release' Event:
+
+Term | Usage
+--- | :---
+eventID | Required
+eventDate | Required
+decimalLatitude & decimalLongitude | Required
+geodeticDatum | Required
+locationID | Strongly Recommended
+maximumDepthInMeters & minimumDepthInMeters | Strongly Recommended
+footprintWKT | Share if available
+modified | Share if available
 
 ...
 
 ## Receiver deployments
 
+Receiver or other listening station deployments should be categorized as Events, with the following guidelines
+
+
+Term | Usage
+--- | :---
+eventID | Required
+eventDate | Required
+decimalLatitude & decimalLongitude | Required
+geodeticDatum | Required
+locationID | Strongly Recommended
+maximumDepthInMeters & minimumDepthInMeters | Strongly Recommended
+footprintWKT | Share if available
+modified | Share if available
 ...
