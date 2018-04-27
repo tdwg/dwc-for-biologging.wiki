@@ -6,7 +6,7 @@ Term | Status
 [occurrenceID](#occurrenceid) | Required
 [organismID](#organismid) | Required
 [eventDate](#eventdate) | Required
-[decimalLatitude & decimalLongitude](##decimallatitude--decimallongitude) | Required
+[decimalLatitude & decimalLongitude](#decimallatitude--decimallongitude) | Required
 [geodeticDatum](#geodeticdatum) | Required
 [scientificName](#scientificname) | Required
 [eventID](#eventid) | Strongly recommended
