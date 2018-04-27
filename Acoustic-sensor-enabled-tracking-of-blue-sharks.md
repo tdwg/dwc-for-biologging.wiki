@@ -39,11 +39,11 @@ Tagged animals released for future detection should have an Occurrence record re
 Term | Usage
 --- | :---
 **[basisOfRecord](#basisofrecord)** | HumanObservation - a human observed the animal in this position
-[occurrenceID](#occurrenceid) | URN notation with datacenter, institution, a short code for project identification within the datacenter or institution, and a unique identifier for the animal (often organismName). Can append the term release for the first release, and increment on subsequent re-releases of the individual E.g: `urn:catalog:otn:Dalhousie:NSBS:Brandy-release`
-[organismID](#organismid) | Required
-[eventDate](#eventdate) | Required
-[decimalLatitude & decimalLongitude](#decimallatitude--decimallongitude) | Required
-[geodeticDatum](#geodeticdatum) | Required
+[occurrenceID](#occurrenceid) | URN notation with datacenter, institution, a short code for project identification within the datacenter or institution, and a dataset-wide unique identifier for the animal (often organismName). Can append the term release for the first release, and increment on subsequent re-releases of the individual E.g.: `urn:catalog:otn:Dalhousie:NSBS:Brandy-release`
+[organismID](#organismid) | URN notation, can be similar to above, with datacenter, institution, short code for project ID, and a unique animal identifier within that domain E.g.:`urn:catalog:otn:Dalhousie:NSBS:Brandy`
+[eventDate](#eventdate) | The date and time the animal was captured. Format is ISO 8601 w/ timezone clearly represented.
+[decimalLatitude & decimalLongitude](#decimallatitude--decimallongitude) | Location the animal was captured.
+[geodeticDatum](#geodeticdatum) | What to use when locating the occurrence using the decimalLatitude and decimalLongitude
 [scientificName](#scientificname) | Required
 [eventID](#eventid) | Strongly recommended
 [samplingProtocol](#samplingprotocol) | Strongly recommended
