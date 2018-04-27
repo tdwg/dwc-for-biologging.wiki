@@ -39,7 +39,7 @@ Tagged animals released for future detection should have an Occurrence record re
 Term | Usage
 --- | :---
 **[basisOfRecord](#basisofrecord)** | HumanObservation - a human observed the animal in this position
-[occurrenceID](#occurrenceid) | Required
+[occurrenceID](#occurrenceid) | URN notation with datacenter, institution, a short code for project identification within the datacenter or institution, and a unique identifier for the animal (often organismName). Can append the term release for the first release, and increment on subsequent re-releases of the individual E.g: `urn:catalog:otn:Dalhousie:NSBS:Brandy-release`
 [organismID](#organismid) | Required
 [eventDate](#eventdate) | Required
 [decimalLatitude & decimalLongitude](#decimallatitude--decimallongitude) | Required
