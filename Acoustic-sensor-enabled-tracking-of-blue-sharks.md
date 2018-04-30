@@ -43,7 +43,7 @@ Tagged animals released for future detection should have an Occurrence record re
 [organismID](#organismid) | URN notation, can be similar to above, with datacenter, institution, short code for project ID, and a unique animal identifier within that domain E.g.:`urn:catalog:otn:Dalhousie:NSBS:Brandy` |
 [eventDate](#eventdate) | The date and time the animal was captured. Format is ISO 8601 w/ timezone clearly represented. |
 [decimalLatitude & decimalLongitude](#decimallatitude--decimallongitude) | Location the animal was captured. |
-[geodeticDatum](#geodeticdatum) | What to use when locating the occurrence using the decimalLatitude and decimalLongitude |
+[geodeticDatum](#geodeticdatum) | What coordinate reference system to use when locating the occurrence using the decimalLatitude and decimalLongitude. Prefer EPSG:4326 |
 [scientificName](#scientificname) | Required |
 [scientificNameID](#scientificnameid) | URN denoting the authority from which the species identification is derived, and an identifier for that species. e.g.: `urn:lsid:marinespecies.org:taxname:105801` for Blue Shark |
 [samplingProtocol](#samplingprotocol) | Link, preferably a DOI, of a description of the capture and tagging methods used for equipping the animal with tracking information. E.g. https://www.nefsc.noaa.gov/nefsc/Narragansett/sharks/instructions.html , https://www.researchgate.net/publication/237011825_Protocols_for_capturing_and_tagging_juvenile_white_sharks_in_near-shore_waters |
@@ -73,12 +73,13 @@ Receiver or other listening station deployments should be categorized as Events,
 
 Term | Usage
 --- | :---
-eventID | Required
-eventDate | Required
-decimalLatitude & decimalLongitude | Required
-geodeticDatum | Required
+eventID | URN notation with sufficient identifiers to create a unique value representing the deployment event, in the form: urn:catalog:[datacenter]:[institution]:[project shortcode]:[datacenter-specific-ID] At OTN, the datacenter-specific ID is a combination of station name, instrument model and serial number, and consecutive deployment number. e.g. `urn:catalog:otn:DFO-MLI:CBS:CBS-271-VR2W-128545-4` All contributing datacenters must ensure that the [institution][project shortcode][datacenter-specific-ID] is unique to their datacenter, then subsequent combination with the [datacenter] component of the URN will guarantee a globally unique eventID.
+
+eventDate | Date range expressed in ISO 8601 format, representing the period when the receiver was on location and able to register detections. e.g.: `2013-07-29T05:34:17Z/2017-06-16T16:21:00Z`
+decimalLatitude & decimalLongitude | Location of receiver deployment.
+geodeticDatum | What coordinate reference system to use when locating the deployment event using the decimalLatitude and decimalLongitude. Prefer EPSG:4326
 locationID | Strongly Recommended
-maximumDepthInMeters & minimumDepthInMeters | Strongly Recommended
-footprintWKT | Share if available
-modified | Share if available
+maximumDepthInMeters & minimumDepthInMeters | Depth range of the instrument deployed. May be the same value for fixed deployments
+footprintWKT | The WKT for this location / path. e.g. POINT(-60.19669 47.33837)
+modified | ISO 8601 datetime representing the date and time when this deployment record was last modified in the source database.
 ...
