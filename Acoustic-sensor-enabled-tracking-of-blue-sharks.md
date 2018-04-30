@@ -45,6 +45,7 @@ Term | Usage
 [decimalLatitude & decimalLongitude](#decimallatitude--decimallongitude) | Location the animal was captured.
 [geodeticDatum](#geodeticdatum) | What to use when locating the occurrence using the decimalLatitude and decimalLongitude
 [scientificName](#scientificname) | Required
+[scientificNameID](#scientificnameid) | URN denoting the authority from which the species identification is derived, and an identifier for that species. e.g.: `urn:lsid:marinespecies.org:taxname:105801` for Blue Shark
 [samplingProtocol](#samplingprotocol) | Link, preferably a DOI, of a description of the capture and tagging methods used for equipping the animal with tracking information. E.g. https://www.nefsc.noaa.gov/nefsc/Narragansett/sharks/instructions.html , https://www.researchgate.net/publication/237011825_Protocols_for_capturing_and_tagging_juvenile_white_sharks_in_near-shore_waters
 [kingdom](#kingdom) | Kingdom to which this species belongs. Can be important for disambiguation in some cases.
 [taxonRank](#taxonrank) | The accuracy to which this taxon has been identified. Ideally `species`
