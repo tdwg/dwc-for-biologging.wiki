@@ -36,20 +36,20 @@ This dataset covers a large range both spatially and between other receiver proj
 ## Capture/tagging of animal
 Tagged animals released for future detection should have an Occurrence record representing each capture. Below are some guidelines for how to populate each field of this capture Occurrence.
 
-Term | Usage
---- | :---
-**[basisOfRecord](#basisofrecord)** | HumanObservation - a human observed the animal in this position
-[occurrenceID](#occurrenceid) | URN notation with datacenter, institution, a short code for project identification within the datacenter or institution, and a dataset-wide unique identifier for the animal (often organismName). Can append the term release for the first release, and increment on subsequent re-releases of the individual E.g.: `urn:catalog:otn:Dalhousie:NSBS:Brandy-release`
-[organismID](#organismid) | URN notation, can be similar to above, with datacenter, institution, short code for project ID, and a unique animal identifier within that domain E.g.:`urn:catalog:otn:Dalhousie:NSBS:Brandy`
-[eventDate](#eventdate) | The date and time the animal was captured. Format is ISO 8601 w/ timezone clearly represented.
-[decimalLatitude & decimalLongitude](#decimallatitude--decimallongitude) | Location the animal was captured.
-[geodeticDatum](#geodeticdatum) | What to use when locating the occurrence using the decimalLatitude and decimalLongitude
-[scientificName](#scientificname) | Required
-[scientificNameID](#scientificnameid) | URN denoting the authority from which the species identification is derived, and an identifier for that species. e.g.: `urn:lsid:marinespecies.org:taxname:105801` for Blue Shark
-[samplingProtocol](#samplingprotocol) | Link, preferably a DOI, of a description of the capture and tagging methods used for equipping the animal with tracking information. E.g. https://www.nefsc.noaa.gov/nefsc/Narragansett/sharks/instructions.html , https://www.researchgate.net/publication/237011825_Protocols_for_capturing_and_tagging_juvenile_white_sharks_in_near-shore_waters
+| Term | Usage |
+| --- | :--- |
+**[basisOfRecord](#basisofrecord)** | HumanObservation - a human observed the animal in this position |
+[occurrenceID](#occurrenceid) | URN notation with datacenter, institution, a short code for project identification within the datacenter or institution, and a dataset-wide unique identifier for the animal (often organismName). Can append the term release for the first release, and increment on subsequent re-releases of the individual E.g.: `urn:catalog:otn:Dalhousie:NSBS:Brandy-release` |
+[organismID](#organismid) | URN notation, can be similar to above, with datacenter, institution, short code for project ID, and a unique animal identifier within that domain E.g.:`urn:catalog:otn:Dalhousie:NSBS:Brandy` |
+[eventDate](#eventdate) | The date and time the animal was captured. Format is ISO 8601 w/ timezone clearly represented. |
+[decimalLatitude & decimalLongitude](#decimallatitude--decimallongitude) | Location the animal was captured. |
+[geodeticDatum](#geodeticdatum) | What to use when locating the occurrence using the decimalLatitude and decimalLongitude |
+[scientificName](#scientificname) | Required |
+[scientificNameID](#scientificnameid) | URN denoting the authority from which the species identification is derived, and an identifier for that species. e.g.: `urn:lsid:marinespecies.org:taxname:105801` for Blue Shark |
+[samplingProtocol](#samplingprotocol) | Link, preferably a DOI, of a description of the capture and tagging methods used for equipping the animal with tracking information. E.g. https://www.nefsc.noaa.gov/nefsc/Narragansett/sharks/instructions.html , https://www.researchgate.net/publication/237011825_Protocols_for_capturing_and_tagging_juvenile_white_sharks_in_near-shore_waters |
 [kingdom](#kingdom) | Kingdom to which this species belongs. Can be important for disambiguation in some cases.
-[taxonRank](#taxonrank) | The accuracy to which this taxon has been identified. Ideally `species`
-[coordinateUncertaintyInMeters](#coordinateuncertaintyinmeters) | Share, if known, how accurately your capture location was meausred.
+[taxonRank](#taxonrank) | The accuracy to which this taxon has been identified. Ideally `species` |
+[coordinateUncertaintyInMeters](#coordinateuncertaintyinmeters) | Share, if known, how accurately your capture location was measured. |
 
 The release of the animal would be classified as an Event. Guidance on completing the fields for this 'release' Event:
 
