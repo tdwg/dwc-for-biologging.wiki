@@ -59,7 +59,7 @@ eventID | Required
 eventDate | Required
 decimalLatitude & decimalLongitude | Required
 geodeticDatum | Required
-locationID | Strongly Recommended
+locationID | Term describing the location of release. If all animals in this project were released in one location, 'Release' could be sufficient.
 maximumDepthInMeters & minimumDepthInMeters | Strongly Recommended
 footprintWKT | Share if available
 modified | Share if available
@@ -77,7 +77,7 @@ eventID | URN notation with sufficient identifiers to create a unique value repr
 eventDate | Date range expressed in ISO 8601 format, representing the period when the receiver was on location and able to register detections. e.g.: `2013-07-29T05:34:17Z/2017-06-16T16:21:00Z`
 decimalLatitude & decimalLongitude | Location of receiver deployment.
 geodeticDatum | What coordinate reference system to use when locating the deployment event using the decimalLatitude and decimalLongitude. Prefer EPSG:4326
-locationID | Strongly Recommended
+locationID | The project-specific location of this receiver or group of receivers. Often analogous to stationID.
 maximumDepthInMeters & minimumDepthInMeters | Depth range of the instrument deployed. May be the same value for fixed deployments
 footprintWKT | The WKT for this location / path. e.g. POINT(-60.19669 47.33837)
 modified | ISO 8601 datetime representing the date and time when this deployment record was last modified in the source database.
