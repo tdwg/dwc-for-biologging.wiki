@@ -56,13 +56,12 @@ The release of the animal would be classified as an Event. Guidance on completin
 Term | Usage
 --- | :---
 eventID | Required
-eventDate | Required
-decimalLatitude & decimalLongitude | Required
-geodeticDatum | Required
+eventDate | ISO 8601 date representing the time of release.
+decimalLatitude & decimalLongitude | Location of the release
+geodeticDatum | Recommend EPSG:4326
 locationID | Term describing the location of release. If all animals in this project were released in one location, 'Release' could be sufficient.
-maximumDepthInMeters & minimumDepthInMeters | Strongly Recommended
 footprintWKT | Share if available
-modified | Share if available
+modified | Date the record was last modified
 
 ...
 
