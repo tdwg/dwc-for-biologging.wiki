@@ -55,7 +55,8 @@ The release of the animal would be classified as an Event. Guidance on completin
 
 Term | Usage
 --- | :---
-eventID | Required
+eventID | URN notation with sufficient identifiers to create a unique value representing the release event, in the form: urn:catalog:[datacenter]:[institution]:[project shortcode]:[datacenter-specific-ID] At OTN, the datacenter-specific ID is a combination of the animal's identifier, project affiliation, and the date of release. e.g. `urn:catalog:otn:DAL:NSBS:NSBS-Hops:20170722053000-release` All contributing datacenters must ensure that the [institution][project shortcode][datacenter-specific-ID] is unique to their datacenter, then subsequent combination with the [datacenter] component of the URN will guarantee a globally unique eventID. Re-captures and re-releases can be distinguished and guaranteed unique using the date component, though this field should not be used as the source of date information. Any other indicator may be included for distinguishing different releases of a single animal.
+occurrenceID | Defined by the capture event, Relates this record to the prior capture event of this animal
 eventDate | ISO 8601 date representing the time of release.
 decimalLatitude & decimalLongitude | Location of the release
 geodeticDatum | Recommend EPSG:4326
@@ -63,6 +64,7 @@ locationID | Term describing the location of release. If all animals in this pro
 footprintWKT | Share if available
 modified | Date the record was last modified
 
+**NB: the release Event record does not represent a distinct Occurrence record from the capture event. Holding periods, movement of the animal while captured, and other confounding circumstances preclude this record from being considered a natural occurrence of the animal. See: [Béguer-Pon et al.](https://dx.doi.org/10.1038/ncomms9705)
 ...
 
 ## Receiver deployments
