@@ -75,7 +75,7 @@ Receiver or other listening station deployments should be categorized as Events,
 Term | Usage
 --- | :---
 eventID | URN notation with sufficient identifiers to create a unique value representing the deployment event, in the form: urn:catalog:[datacenter]:[institution]:[project shortcode]:[datacenter-specific-ID] At OTN, the datacenter-specific ID is a combination of station name, instrument model and serial number, and consecutive deployment number. e.g. `urn:catalog:otn:DFO-MLI:CBS:CBS-271-VR2W-128545-4` All contributing datacenters must ensure that the [institution][project shortcode][datacenter-specific-ID] is unique to their datacenter, then subsequent combination with the [datacenter] component of the URN will guarantee a globally unique eventID.
-eventDate | Date range expressed in ISO 8601 format, representing the period when the receiver was on location and able to register detections. e.g.: `2013-07-29T05:34:17Z/2017-06-16T16:21:00Z`
+eventDate | Date range expressed in ISO 8601 format, representing the period when the receiver was on location and able to register detections. e.g.: `2013-07-29T05:34:17Z/2017-06-16T16:21:00Z`. For still-active receivers, a single date indicating the beginning of the receiver deployment. (FUTURE: when ISO 8601 accepts open-ended date ranges, consider [start-date]/.. as per their recommendation.)
 decimalLatitude & decimalLongitude | Location of receiver deployment.
 geodeticDatum | What coordinate reference system to use when locating the deployment event using the decimalLatitude and decimalLongitude. Prefer EPSG:4326
 locationID | The project-specific location of this receiver or group of receivers. Often analogous to stationID.
