@@ -25,6 +25,9 @@ EventDate: Must be ISO-8601 compliant, without omitting any known values, with p
 GeodeticDatum: EPSG:4326 recommended 
 ### scientificName
 ### eventID
+`eventID` = `urn:<institutionCode>:<project shortcode>:<datacenter-specific-ID>`
+`datacenter-specific-ID=station-instrument-serial-deployment#` is OTN’s method
+
 ### samplingProtocol
 samplingProtocol must contain a doi or url to published protocol - no free text- or could link to sensorML with a single record that designates the tagging of the animal as basisOfRecord:HumanObservation to delineate the point in time that the animal was in hand. Future detections of the animal by stations will be designated basisOfRecord:MachineObservation.
 
@@ -32,9 +35,6 @@ samplingProtocol must contain a doi or url to published protocol - no free text-
 ### taxonRank
 ### coordinateUncertaintyInMeters
 coordinateUncertaintyInMeters important to include - yes but never have that information, no way to make an educated guess about the upper limit because of the environmental variables affecting the range. Measurements are done on individual studies but it’s pretty much impossible to do for multiple studies.
-
-
-
 
 
 # Event Core 
@@ -50,7 +50,11 @@ Term | Status
 [modified](#modified) | Share if available
 
 ### eventID
+Recommendation is to have a reduced (minimum number required) number of events- not necessarily creating one to one relationships between occurrences and events
+
 ### eventDate
+eventDate would be a range in the case of acoustic telemetry
+
 ### decimalLatitude & decimalLongitude
 ### geodeticDatum
 ### locationID
@@ -58,39 +62,46 @@ Term | Status
 ### footprintWKT
 ### modified
 
-eventDate would be a range in the case of acoustic telemetry
-
-Recommendation is to have a reduced (minimum number required) number of events- not necessarily creating one to one relationships between occurrences and events
-
 coordinateUncertaintyInMeters important to include - yes but never have that information, no way to make an educated guess about the upper limit because of the environmental variables affecting the range. Measurements are done on individual studies but it’s pretty much impossible to do for multiple studies.
-
-
-`eventID` = `urn:<institutionCode>:<project shortcode>:<datacenter-specific-ID>`
-
-`datacenter-specific-ID=station-instrument-serial-deployment#` is OTN’s method
 
 # MeasurementOrFact
 Term | Status
 --- | :---
-measurementType | Required
-measurementValue | Required
-measurementUnit | Strongly Recommended
-measurementMethod | Strongly Recommended
-measurementTypeID | Strongly Recommended
-measurementMethodID | Strongly Recommended
-measurementUnitID | Strongly Recommended
-measurementAccuracy | Share if available
-measurementDeterminedDate | Share if available
-measurementDeterminedBy | Share if available
-measurementRemarks | Share if available
-measurementValueID | Share if available
+[occurrenceID](#occurrenceid) | Required
+[measurementType](#measurementtype) | Required
+[measurementValue](#measurementvalue) | Required
+[eventID](#eventid) | Strongly Recommended
+[measurementUnit](#measurementunit) | Strongly Recommended
+[measurementMethod](#measurementmethod) | Strongly Recommended
+[measurementTypeID](#measurementtypeid) | Strongly Recommended
+[measurementMethodID](#measurementmethodid) | Strongly Recommended
+[measurementUnitID](#measurementunitid) | Strongly Recommended
+[measurementAccuracy](#measurementaccuracy) | Share if available
+[measurementDeterminedDate](#measurementdetermineddate) | Share if available
+[measurementDeterminedBy](#measurementdeterminedby) | Share if available
+[measurementRemarks](#measurementremarks) | Share if available
+[measurementValueID](#measurementvalueid) | Share if available
 
+### occurrenceID
+When the basisOfRecord = HumanObservation occurrence IDs would include measurements like: length, weight, sex, alternative organism ids (color ring codes, wing tag codes, floy tag IDs).
 
-For HumanObservation occurrence IDs: length, weight, sex, alternative organism ids (color ring codes, wing tag codes, floy tag IDs)
+When the basisOfRecord = MachineObservation occurrence IDs would include measurements like: temperature, depth, etc.
 
-For MachineObservation occurrenceIDs: temperature, depth, etc.
+### eventIDs
+For event IDs associated with attached equipment, measurements might include: release id, hardware ids, sensor slope, sensor intercept, sensor type, sensor unit, transmitter id, tag id.
 
-For event IDs associated w/ attached equipment: release id, hardware ids, sensor slope, sensor intercept, sensor type, sensor unit, transmitter id, tag id
+### measurementType
+### measurementValue
+### measurementUnit
+### measurementMethod
+### measurementTypeID
+### measurementMethodID
+### measurementUnitID
+### measurementAccuracy
+### measurementDeterminedDate
+### measurementDeterminedBy
+### measurementRemarks
+### measurementValueID
 
 MOF Units and measurement types should be referenced in NERC if possible.
 
