@@ -111,8 +111,6 @@ tag_id Unique tag ID.  Dual sensor tags have different transmitter IDs but the s
 
 release_id Unique tag release ID. A given tag ID may be associated with several release IDs if it has been re-deployed.
 
-How do you differentiate tracking data from sampling data- use MachineObservation and OrganismID
-
 Decision: Release is an event with an associated occurrence(BOR:HumanObservation) and that will have the mof release_id and any other hardware ids. 
 
 If its a sensor tag and you have the tag spec sheet then you would have sensor slope, intercept, type, and unit in mof.
