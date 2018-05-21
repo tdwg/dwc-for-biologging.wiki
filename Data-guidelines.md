@@ -15,7 +15,7 @@ Term | Status
 [taxonRank](#taxonrank) | Strongly recommended
 [coordinateUncertaintyInMeters](#coordinateuncertaintyinmeters) | Share if available
 
-### basisOfRecord
+### [basisOfRecord](http://rs.tdwg.org/dwc/terms/#basisOfRecord)
 ### occurrenceID
 ### organismID
 ### eventDate
