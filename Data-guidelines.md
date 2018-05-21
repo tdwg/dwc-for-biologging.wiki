@@ -16,24 +16,24 @@ Term | Status
 [coordinateUncertaintyInMeters](#coordinateuncertaintyinmeters) | Share if available
 
 ### [basisOfRecord](http://rs.tdwg.org/dwc/terms/#basisOfRecord)
-### occurrenceID
-### organismID
-### eventDate
+### [occurrenceID](http://rs.tdwg.org/dwc/terms/#occurrenceID)
+### [organismID](http://rs.tdwg.org/dwc/terms/#organismID)
+### [eventDate](http://rs.tdwg.org/dwc/terms/#eventDate)
 EventDate: Must be ISO-8601 compliant, without omitting any known values, with precision preferably up to the second or millisecond. Timezone is required. Time ranges should be represented by full datetimes with time zone in both halves of the range.
-### decimalLatitude & decimalLongitude
-### geodeticDatum
+### [decimalLatitude & decimalLongitude](http://rs.tdwg.org/dwc/terms/#decimalLatitude)
+### [geodeticDatum](http://rs.tdwg.org/dwc/terms/#geodeticDatum)
 GeodeticDatum: EPSG:4326 recommended 
-### scientificName
-### eventID
+### [scientificName](http://rs.tdwg.org/dwc/terms/#scientificName)
+### [eventID](http://rs.tdwg.org/dwc/terms/#eventID)
 `eventID` = `urn:<institutionCode>:<project shortcode>:<datacenter-specific-ID>`
 `datacenter-specific-ID=station-instrument-serial-deployment#` is OTN’s method
 
-### samplingProtocol
+### [samplingProtocol](http://rs.tdwg.org/dwc/terms/#samplingProtocol)
 samplingProtocol must contain a doi or url to published protocol - no free text- or could link to sensorML with a single record that designates the tagging of the animal as basisOfRecord:HumanObservation to delineate the point in time that the animal was in hand. Future detections of the animal by stations will be designated basisOfRecord:MachineObservation.
 
-### kingdom
-### taxonRank
-### coordinateUncertaintyInMeters
+### [kingdom](http://rs.tdwg.org/dwc/terms/#kingdom)
+### [taxonRank](http://rs.tdwg.org/dwc/terms/#taxonRank)
+### [coordinateUncertaintyInMeters](http://rs.tdwg.org/dwc/terms/#coordinateUncertaintyInMeters)
 coordinateUncertaintyInMeters important to include - yes but never have that information, no way to make an educated guess about the upper limit because of the environmental variables affecting the range. Measurements are done on individual studies but it’s pretty much impossible to do for multiple studies.
 
 
@@ -57,12 +57,10 @@ eventDate would be a range in the case of acoustic telemetry
 
 ### decimalLatitude & decimalLongitude
 ### geodeticDatum
-### locationID
-### maximumDepthInMeters & minimumDepthInMeters
-### footprintWKT
-### modified
-
-coordinateUncertaintyInMeters important to include - yes but never have that information, no way to make an educated guess about the upper limit because of the environmental variables affecting the range. Measurements are done on individual studies but it’s pretty much impossible to do for multiple studies.
+### [locationID](http://rs.tdwg.org/dwc/terms/#locationID)
+### [maximumDepthInMeters & minimumDepthInMeters](http://rs.tdwg.org/dwc/terms/#minimumDepthInMeters)
+### [footprintWKT](http://rs.tdwg.org/dwc/terms/#footprintWKT
+### [modified](http://rs.tdwg.org/dwc/terms/#dcterms:modified)
 
 # MeasurementOrFact
 Term | Status
@@ -90,17 +88,17 @@ When the basisOfRecord = MachineObservation occurrence IDs would include measure
 ### eventIDs
 For event IDs associated with attached equipment, measurements might include: release id, hardware ids, sensor slope, sensor intercept, sensor type, sensor unit, transmitter id, tag id.
 
-### measurementType
-### measurementValue
-### measurementUnit
-### measurementMethod
+### [measurementType](http://rs.tdwg.org/dwc/terms/#measurementType)
+### [measurementValue](http://rs.tdwg.org/dwc/terms/#measurementValue)
+### [measurementUnit](http://rs.tdwg.org/dwc/terms/#measurementUnit)
+### [measurementMethod](http://rs.tdwg.org/dwc/terms/#measurementMethod)
 ### measurementTypeID
 ### measurementMethodID
 ### measurementUnitID
-### measurementAccuracy
-### measurementDeterminedDate
-### measurementDeterminedBy
-### measurementRemarks
+### [measurementAccuracy](http://rs.tdwg.org/dwc/terms/#measurementAccuracy)
+### [measurementDeterminedDate](http://rs.tdwg.org/dwc/terms/#measurementDeterminedDate)
+### [measurementDeterminedBy](http://rs.tdwg.org/dwc/terms/#measurementDeterminedBy)
+### [measurementRemarks](http://rs.tdwg.org/dwc/terms/#measurementRemarks)
 ### measurementValueID
 
 MOF Units and measurement types should be referenced in NERC if possible.
