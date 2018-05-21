@@ -16,6 +16,8 @@ Term | Status
 [coordinateUncertaintyInMeters](#coordinateuncertaintyinmeters) | Share if available
 
 ### [basisOfRecord](http://rs.tdwg.org/dwc/terms/#basisOfRecord)
+A single record in the Occurrence Core will designate basisOfRecord:HumanObservation to delineate the point in time that the animal was in hand. Future detections of the animal by stations will be designated basisOfRecord:MachineObservation. This is one of the primary ways (combined with organismID) a user would know that the multiple observations are actually multiple detections of the same animal.
+
 ### [occurrenceID](http://rs.tdwg.org/dwc/terms/#occurrenceID)
 ### [organismID](http://rs.tdwg.org/dwc/terms/#organismID)
 ### [eventDate](http://rs.tdwg.org/dwc/terms/#eventDate)
