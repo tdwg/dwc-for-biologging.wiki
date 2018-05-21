@@ -59,7 +59,7 @@ eventDate would be a range in the case of acoustic telemetry
 ### geodeticDatum
 ### [locationID](http://rs.tdwg.org/dwc/terms/#locationID)
 ### [maximumDepthInMeters & minimumDepthInMeters](http://rs.tdwg.org/dwc/terms/#minimumDepthInMeters)
-### [footprintWKT](http://rs.tdwg.org/dwc/terms/#footprintWKT
+### [footprintWKT](http://rs.tdwg.org/dwc/terms/#footprintWKT)
 ### [modified](http://rs.tdwg.org/dwc/terms/#dcterms:modified)
 
 # MeasurementOrFact
