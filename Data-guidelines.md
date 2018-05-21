@@ -40,14 +40,23 @@ coordinateUncertaintyInMeters important to include - yes but never have that inf
 # Event Core 
 Term | Status
 --- | :---
-eventID | Required
-eventDate | Required
-decimalLatitude & decimalLongitude | Required
-geodeticDatum | Required
-locationID | Strongly Recommended
-maximumDepthInMeters & minimumDepthInMeters | Strongly Recommended
-footprintWKT | Share if available
-modified | Share if available
+[eventID](#eventid)| Required
+[eventDate](#eventdate) | Required
+[decimalLatitude & decimalLongitude](#decimallatitude--decimallongitude) | Required
+[geodeticDatum](#geodeticdatum) | Required
+[locationID](#locationid) | Strongly Recommended
+[maximumDepthInMeters & minimumDepthInMeters](#maximumdepthinmeters--minimumdepthinmeters) | Strongly Recommended
+[footprintWKT](#footprinkWKT) | Share if available
+[modified](#modified) | Share if available
+
+### eventID
+### eventDate
+### decimalLatitude & decimalLongitude
+### geodeticDatum
+### locationID
+### maximumDepthInMeters & minimumDepthInMeters
+### footprintWKT
+### modified
 
 eventDate would be a range in the case of acoustic telemetry
 
