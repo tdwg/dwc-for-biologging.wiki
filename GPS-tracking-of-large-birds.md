@@ -1,23 +1,3 @@
-To be completed by @peterdesmet.
+## This page will be deleted in the near future
 
-# Introduction
-
-Short introduction to this dataset, link to project.
-
-# Why this use case?
-
-...
-
-# Schema
-
-...
-
-# Darwin Core
-
-## Capture/tagging of bird
-
-...
-
-## GPS fixes of birds
-
-...
+@peterdesmet: Decided to contribute to a mammal GPS tracking dataset from Movebank prepared by @sarahcd instead. That use case is very similar to this one and it is not useful to have both.
