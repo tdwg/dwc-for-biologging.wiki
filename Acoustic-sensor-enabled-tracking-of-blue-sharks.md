@@ -98,3 +98,19 @@ measurementUnitID | BODC NERC vocabulary code URI for the measurement unit. See 
 measurementValue | The value of the measurement
 occurrenceID | The occurrenceID for the capture event that led to the measurement.
 
+
+# Measurements made by on-animal sensor, as communicated to and recorded at the stationary receiver.
+
+This is a paradigm that is common in acoustic telemetry. The sensor will not likely be recovered, so a snapshot of the measurement is transmitted to the stationary acoustic receiver and located by that receiver's position. Oxygen, temperature, salinity, pressure sensors are all commonly used in this paradigm. Other sensors, optical, accelerometry, etc, that are recorded on the attachment and recovered after deployment or transmitted via satellite, might not use this paradigm to record the measurement events.
+
+Term | Usage
+--- | :---
+eventID | The deployment event for the receiver that 'saw' the measurement.
+measurementDeterminedDate | ISO 8601 datetime for the measurement. Fallback to the tagging event if no specific recorded measurement time.
+measurementType | Measurement type corresponding to the measurementTypeID. Eg. temperature, depth
+measurementTypeID | BODC NERC vocabulary code URI for the measurement type. See P01 for guidance.
+measurementUnit | The unit of measurement, as specified in measurementUnitID
+measurementUnitID | BODC NERC vocabulary code URI for the measurement unit. See P06 for guidance.
+measurementValue | The value of the measurement
+occurrenceID | The machine observation of the animal at the receiver that allowed for this measurement
+
