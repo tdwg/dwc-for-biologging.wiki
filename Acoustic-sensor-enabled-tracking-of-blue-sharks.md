@@ -83,3 +83,18 @@ maximumDepthInMeters & minimumDepthInMeters | Depth range of the instrument depl
 footprintWKT | The WKT for this location / path. e.g. POINT(-60.19669 47.33837)
 modified | ISO 8601 datetime representing the date and time when this deployment record was last modified in the source database.
 ...
+
+# Animal morphology measurements taken at capture time
+
+Term | Usage
+--- | :---
+measurementDeterminedBy | The name (or other identifier such as ORCID) of the person making the measurement. Often the 'tagger' in OTN metadata sheet parlance.
+measurementDeterminedDate | ISO 8601 datetime for the measurement. Fallback to the tagging event if no specific recorded measurement time.
+measurementRemarks | Tagging remarks may be appropriate here.
+measurementType | Fairly free field, corresponding to the measurementTypeID field. Eg: weight, length (various types: Fork, Total, Carapace), lifestage, sex, etc.
+measurementTypeID | BODC NERC vocabulary code URI for the measurement type. See P01 (https://www.bodc.ac.uk/resources/vocabularies/vocabulary_search/P01/) for guidance. Eg: weight (http://vocab.nerc.ac.uk/collection/P01/current/SPWGXX01/) and standard length (http://vocab.nerc.ac.uk/collection/P01/current/SL01XX01/)
+measurementUnit | The unit of measurement, as specified in measurementUnitID
+measurementUnitID | BODC NERC vocabulary code URI for the measurement unit. See P06 () for guidance. Eg: m = ttp://vocab.nerc.ac.uk/collection/P06/current/ULAA/ and kg = http://vocab.nerc.ac.uk/collection/P06/current/KGXX/
+measurementValue | The value of the measurement
+occurrenceID | The occurrenceID for the capture event that led to the measurement.
+
