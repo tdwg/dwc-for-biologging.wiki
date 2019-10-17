@@ -6,7 +6,7 @@ This dataset is a subset of GPS and acceleration data from collared mammals desc
 
 # Why this use case?
 
-[Movebank](https://www.movebank.org) stores a large range of tracking and other bio-logging data that in a shared format, offering good test cases for bio-logging data in Darwin Core (DwC). The datasets in the [Movebank Data Repository](https://www.movebank.org/node/15294) have been reviewed for quality and completeness and are published with CC0 licenses, making them appropriate for testing proposed DwC archive formats and sharing publicly. Further, we have the goal to make these published datasets discoverable in GBIF, so we can make use of the format once it is defined. 
+[Movebank](https://www.movebank.org) stores a large range of tracking and other bio-logging data in a shared format and with a [vocabulary](http://vocab.nerc.ac.uk/collection/MVB) published on the NERC Vocabulary Server, offering good test cases for bio-logging data in Darwin Core (DwC). The datasets in the [Movebank Data Repository](https://www.movebank.org/node/15294) have been reviewed for quality and completeness and are published with CC0 licenses, making them appropriate for testing proposed DwC archive formats and sharing publicly. Further, we have the goal to make these published datasets discoverable in GBIF, so we can make use of the format once it is defined. 
 
 I selected this dataset because it includes a variety of common features of bio-logging datasets that should be supported by the DwC and will require discussion:
 - measurements from location sensors (GPS) and other bio-logging sensors (acc, temp)
@@ -15,9 +15,4 @@ I selected this dataset because it includes a variety of common features of bio-
 - deployment-, tag- and animal-specific information
 
 # Status
-The current version of the dataset in OBIS-ENV-DATA DwC archive format, and referred to in outstanding issues, is at 
-[https://www.dropbox.com/sh/yme2zwhi5bhu17c/AADGftOLPapfjj_TaEA3_EC5a?dl=0](https://www.dropbox.com/sh/yme2zwhi5bhu17c/AADGftOLPapfjj_TaEA3_EC5a?dl=0)
-
-The original data can be downloaded from the repository (DOI [10.5441/001/1.7d8301h2](http://dx.doi.org/10.5441/001/1.7d8301h2)) (3 data files as csv and 1 readme text file). The DwC example includes a subset of 3 deployments from this dataset.
-
-Current issues in this GitHub repository describe several improvements yet to be made to the example, so I've posted the links here to illustrate in the meantime.
+The current version of the dataset in OBIS-ENV-DATA DwC archive format, and referred to in outstanding issues, is in the [use-cases folder](https://github.com/tdwg/dwc-for-biologging/tree/master/use-cases/Movebank-GPS-ACC-terrestrial-mammals/Movebank_Mahoney_DwC-A_V3_small) of this repository. Note that for simplicity and to keep file sizes small on GitHub, this example includes only the deployment-level metadata and the first 10 GPS and ACC records for 3 out of 19 deployments (29 KB out of 110 MB, for the csv files in Movebank's format). The complete original dataset can be downloaded from the links above (3 data files as csv and 1 readme text file). 
