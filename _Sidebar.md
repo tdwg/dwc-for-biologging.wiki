@@ -3,6 +3,5 @@
   - [[Data guidelines]]
   - [[Metadata guidelines]]
 - Use cases
-  - [[GPS tracking of large birds]]
   - [[Acoustic sensor-enabled tracking of blue sharks]]
   - [[Terrestrial mammal GPS and ACC data from Movebank]]
