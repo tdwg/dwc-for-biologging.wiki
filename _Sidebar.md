@@ -5,6 +5,6 @@
 - Use cases
   - [[Acoustic sensor-enabled tracking of blue sharks]]
   - [[Camera trap data]]
-  - [[Movebank GPS data|movebank-gps]]
+  - [[Movebank GPS data]]
   - [[RAATD dataset]]
   - [[Terrestrial mammal GPS and ACC data from Movebank]]
