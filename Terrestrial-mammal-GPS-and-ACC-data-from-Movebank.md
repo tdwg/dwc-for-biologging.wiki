@@ -1,4 +1,4 @@
-To be completed by @sarahcd.
+_By [Sarah Davidson](@sarahcd)_
 
 # Introduction
 
