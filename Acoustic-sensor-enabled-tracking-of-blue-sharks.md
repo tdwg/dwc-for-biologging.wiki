@@ -1,4 +1,6 @@
-IN PROGRESS - To be completed by @jdpye
+_By [Jon Pye](https://github.com/jdpye)_
+
+IN PROGRESS
 
 Provisionary dataset available at: http://members.devel.oceantrack.org/ipt/resource?r=otndalnsbluesharktracking
 
