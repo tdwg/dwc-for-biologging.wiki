@@ -32,7 +32,7 @@ This dataset covers a large range both spatially and between other receiver proj
 
 
 # Schema
-![acoustic-obis-env-data-schema](https://raw.githubusercontent.com/tdwg/dwc-for-biologging/master/use-cases/Acoustic-sensor-enabled-tracking-of-blue-sharks/acoustic_obis_env_diagram.png)
+![acoustic-obis-env-data-schema](https://raw.githubusercontent.com/tdwg/dwc-for-biologging/master/primary/Acoustic-sensor-enabled-tracking-of-blue-sharks/acoustic_obis_env_diagram.png)
 
 
 # Darwin Core
