@@ -6,7 +6,7 @@ Animal GPS tracking data formatted in the [Movebank Attribute Dictionary](https:
 
 ## Darwin Core recommendation
 
-Deployments (animal+tag associations) are parent events, with tag attachment (a human observation) and GPS positions (machine observations) as child events. The parent event itself does not contain any information other than an ID. GPS positions are downsampled to the first GPS position per hour, to reduce the size of high-frequency data.
+Deployments (animal+tag associations) are parent events, with tag attachment (a human observation) and GPS positions (machine observations) as child events. The parent event itself does not contain any information other than an ID, meaning that data can be expressed in an Occurrence Core with one row per observation and `parentEventID` shared by all occurrences in a deployment.
 
 ## Implementation
 
