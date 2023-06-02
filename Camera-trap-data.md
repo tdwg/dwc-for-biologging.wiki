@@ -12,8 +12,6 @@ Deployments (of camera traps) are parent events, with observations (machine obse
 
 We recommend using the "camtraptor" R package, which was developed in collaboration with John Wieczorek and GBIF. Its [`write_dwc()`](https://inbo.github.io/camtraptor/reference/write_dwc.html) function automatically transforms a Camtrap DP to Darwin Core. A [`write_eml()`](https://inbo.github.io/camtraptor/reference/write_eml.html) function is also available.
 
-For transformations outside of R, use and adapt the [SQL](https://github.com/inbo/camtraptor/tree/main/inst/sql) used by the function.
-
 ## Example
 
 _MICA - Muskrat and coypu camera trap observations in Belgium, the Netherlands and Germany_ is a camera trap dataset published by the Research Institute for Nature and Forest (INBO). The original dataset contains over 1k deployments, 2.5M media and 129k observations (many not of animals).
