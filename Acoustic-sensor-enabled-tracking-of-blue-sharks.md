@@ -119,3 +119,25 @@ measurementUnitID | BODC NERC vocabulary code URI for the measurement unit. See 
 measurementValue | The value of the measurement
 occurrenceID | The machine observation of the animal at the receiver that allowed for this measurement
 
+
+# Detections of the animals at deployed receiver stations
+
+In acoustic telemetry, detection data is often retrieved and added to the archive well after the tagging and receiver deployment events have occurred. So it is not improbable to have a DwC archive with only release information for some time before augmenting it periodically with new detection data that has been contributed by various researchers to the Network data system.
+
+Acoustic telemetry studies using PPM to communicate individual tag codes, when operated in dynamic environments or environments having many active tags at the same time, are susceptible to producing false detections (see [Simpfendorfer et al 2015](https://animalbiotelemetry.biomedcentral.com/articles/10.1186/s40317-015-0094-z) for the concerns of ). In order to provide an appropriate volume of Occurrences and Events to the OBIS data system, we first seek to filter out false detections, and then create hourly detection summary entries in the Occurrence dataset. One popular algorithm used to filter false detections in acoustic telemetry is known as the Pincock filter, where multiple detections of the same tag code within a specified time frame is used as confirmation of a true detection of that tag code.
+
+OTN builds archives from the global database of animal detections, and so must use an algorithm like the Pincock filter to remove as many likely false detections as possible. OTN uses the Pincock filter as it is implemented in the Python module [resonATe](https://resonate.readthedocs.io/en/latest/) to remove single detections from any receiver in the data system, and then summarizes the remaining detections into Occurrence entries as follows.
+
+The time of first detection at each receiver per hour is recorded as the `eventDate`, the `organismID` is set to the unique identifier for the organism in the OTN database, and the `individualCount` is set to 1. This approach is modeled after the example used for creating occurrence records from satellite detections in the `movePub` package [here](https://github.com/inbo/movepub/blob/main/inst/sql/dwc_occurrence.sql) and creates entries in the DwC field `dataGeneralizations` that reads 'subsampled by hour: first of # record(s)' for each occurrence.
+
+In this way, individual animal movement patterns captured in acoustic telemetry studies can be represented in OBIS, while ensuring hundreds of records are not created for highly resident species that remain near listening equipment for long periods of time.
+
+
+# Project-level metadata and Data Contributors in eml.xml
+
+Participants in the Network necessarily contribute data to one another's studies. OTN considers the tagged animals from any study to be the indivisible unit of that study, and builds DwC archives that are focused on the tagging data first. If a project deploys no receivers and only has tags, a simplified Occurrence Core archive can be created instead of an Event Core archive detailing their receiver deployment efforts.
+
+When datasets include detections from external projects and partners from other parts of the Network, OTN aggregates the PIs of these projects and includes them in the eml.xml for the DwC archives using the EML-defined role `Content Provider`. Their contributing receiver deployments are also necessarily included in the Event data for the archive. Internal project members will have priority over any external contributor added in this manner, but this method ensures the attribution of all contributors to any animal movement dataset. 
+
+See [this Occurrence-core project from Georgia Aquarium](https://members.oceantrack.org/ipt/resource?r=otngaimanga-_tag_habitatu#anchor-contacts) for an example of how external partners can be included in the project metadata when they contribute detection data to a repository.
+See [the Contact list for this Blue Shark project](https://members.oceantrack.org/ipt/resource?r=otndalnsbluesharktracking#anchor-contacts) for examples of external contributors to this wider-ranging species being included as Content Providers at the project level.
