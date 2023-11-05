@@ -133,6 +133,7 @@ The time of first detection at each receiver per hour is recorded as the `eventD
 In this way, individual animal movement patterns captured in acoustic telemetry studies can be represented in OBIS, while ensuring hundreds of records are not created for highly resident species that remain near listening equipment for long periods of time.
 
 ## Event Core
+### Event Core data file
 | Term | Usage |
 | --- | :--- |
 eventDate | Date of the first detection at a receiver location of this individual.
@@ -141,7 +142,7 @@ geodeticDatum | What coordinate reference system to use when locating the deploy
 [coordinateUncertaintyInMeters](#coordinateUncertaintyInMeters) | set to 1000 representing a rough estimate of maximum range of acoustic detections, not instrument-specific. Can be expanded in cases where contributors do not provide fully-accurate locations for their instrument deployments (e.g. networks that round their lat/lon to 2 decimal places before publication will have a larger `coordinateUncertainty` for their contributed detections)
 
 
-### Occurrence extension
+### Occurrence extension data file
 | Term | Usage |
 | --- | :--- |
 **[basisOfRecord](#basisofrecord)** | MachineObservation - as the individual was detected by a listening station decoding its tagged ping |
@@ -158,7 +159,7 @@ geodeticDatum | What coordinate reference system to use when locating the deploy
 Note that we do not include measurements, including lifestage and sex, in the occurrence records for machine observations. Measurements are not valid except at the time of the occurrence at which they were measured. 
 
 ## Occurrence Core
-
+### Occurrence Core data file
 | Term | Usage |
 | --- | :--- |
 **[basisOfRecord](#basisofrecord)** | MachineObservation - as the individual was detected by a listening station decoding its tagged ping |
