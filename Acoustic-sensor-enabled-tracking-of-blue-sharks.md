@@ -177,7 +177,7 @@ geodeticDatum | What coordinate reference system to use when locating the deploy
 [taxonRank](#taxonrank) | The accuracy to which this taxon has been identified. Ideally `species` |
 [coordinateUncertaintyInMeters](#coordinateuncertaintyinmeters) | Share, if known, how accurately your capture location was measured. |
 
-
+Note that we do not include measurements, including lifestage and sex, in the occurrence records for machine observations. Measurements are not valid except at the time of the occurrence at which they were measured. 
 
 
 # Project-level metadata and Data Contributors in eml.xml
