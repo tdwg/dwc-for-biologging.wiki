@@ -133,15 +133,21 @@ The time of first detection at each receiver per hour is recorded as the `eventD
 In this way, individual animal movement patterns captured in acoustic telemetry studies can be represented in OBIS, while ensuring hundreds of records are not created for highly resident species that remain near listening equipment for long periods of time.
 
 ## Event Core
+| Term | Usage |
+| --- | :--- |
+eventDate | Date of the first detection at a receiver location of this individual.
+decimalLatitude & decimalLongitude | Location of the detecting receiver's deployment.
+geodeticDatum | What coordinate reference system to use when locating the deployment event using the `decimalLatitude` and `decimalLongitude`. Prefer EPSG:4326
+[coordinateUncertaintyInMeters](#coordinateUncertaintyInMeters) | set to 1000 representing a rough estimate of maximum range of acoustic detections, not instrument-specific. Can be expanded in cases where contributors do not provide fully-accurate locations for their instrument deployments (e.g. networks that round their lat/lon to 2 decimal places before publication will have a larger `coordinateUncertainty` for their contributed detections)
 
 
-
-
+### Occurrence extension
 | Term | Usage |
 | --- | :--- |
 **[basisOfRecord](#basisofrecord)** | MachineObservation - as the individual was detected by a listening station decoding its tagged ping |
 [occurrenceID](#occurrenceid) | A unique identifier for this detection 'bucket', compiled by OTN using the authority and contributing project, the listening station that recorded the occurrence, and the organismID and time-bin for this summary. E.g.: `otn:OTN.CBS:CBS-180-VR4-250528-2_NSBS-Daisy_2019-08-04T6` |
-[organismID](#organismid) | a unique animal identifier within that domain. OTN includes the project code in order to ensure this uniqueness between projects. Default value when no researcher-supplied organismID exists is to use the tag's unique ID and the date of attachment to build a unique entry. E.g.:`NSBS-Daisy`, `V16-123443_2020-05-05T15:10:00` |
+[organismID](#organismid) | a unique animal identifier within that domain. OTN includes the project code in order to ensure this uniqueness between projects. Default value when no researcher-supplied `organismID` exists is to use the tag's unique ID and the date of attachment to build a unique entry. E.g.:`NSBS-Daisy`, `V16-123443_2020-05-05T15:10:00` |
+[dataGeneralizations](#dataGeneralizations) | How the data were summarized, in this example `subsampled by hour: first of # record(s)`| 
 [scientificName](#scientificname) | Required |
 [scientificNameID](#scientificnameid) | URN denoting the authority from which the species identification is derived, and an identifier for that species. e.g.: `urn:lsid:marinespecies.org:taxname:105801` for Blue Shark |
 [samplingProtocol](#samplingprotocol) | Link, preferably a DOI, of a description of the capture and tagging methods used for equipping the animal with tracking information. E.g. [White Sharks (US)](https://www.nefsc.noaa.gov/nefsc/Narragansett/sharks/instructions.html) , [White Sharks(AU)](https://goo.gl/LMqjD2) |
@@ -152,6 +158,23 @@ In this way, individual animal movement patterns captured in acoustic telemetry 
 Note that we do not include measurements, including lifestage and sex, in the occurrence records for machine observations. Measurements are not valid except at the time of the occurrence at which they were measured. 
 
 ## Occurrence Core
+
+| Term | Usage |
+| --- | :--- |
+**[basisOfRecord](#basisofrecord)** | MachineObservation - as the individual was detected by a listening station decoding its tagged ping |
+[occurrenceID](#occurrenceid) | A unique identifier for this detection 'bucket', compiled by OTN using the authority and contributing project, the listening station that recorded the occurrence, and the organismID and time-bin for this summary. E.g.: `otn:OTN.CBS:CBS-180-VR4-250528-2_NSBS-Daisy_2019-08-04T6` |
+[organismID](#organismid) | a unique animal identifier within that domain. OTN includes the project code in order to ensure this uniqueness between projects. Default value when no researcher-supplied organismID exists is to use the tag's unique ID and the date of attachment to build a unique entry. E.g.:`NSBS-Daisy`, `V16-123443_2020-05-05T15:10:00` |
+eventDate | Date of the first detection at a receiver location of this individual.
+decimalLatitude & decimalLongitude | Location of the detecting receiver's deployment.
+geodeticDatum | What coordinate reference system to use when locating the deployment event using the `decimalLatitude` and `decimalLongitude`. Prefer EPSG:4326
+[dataGeneralizations](#dataGeneralizations) | How the data were summarized, in this example `subsampled by hour: first of # record(s)`| 
+[coordinateUncertaintyInMeters](#coordinateUncertaintyInMeters) | set to 1000 representing a rough estimate of maximum range of acoustic detections, not instrument-specific. Can be expanded in cases where contributors do not provide fully-accurate locations for their instrument deployments (e.g. networks that round their lat/lon to 2 decimal places before publication will have a larger `coordinateUncertainty` for their contributed detections)
+[scientificName](#scientificname) | Required |
+[scientificNameID](#scientificnameid) | URN denoting the authority from which the species identification is derived, and an identifier for that species. e.g.: `urn:lsid:marinespecies.org:taxname:105801` for Blue Shark |
+[samplingProtocol](#samplingprotocol) | Link, preferably a DOI, of a description of the capture and tagging methods used for equipping the animal with tracking information. E.g. [White Sharks (US)](https://www.nefsc.noaa.gov/nefsc/Narragansett/sharks/instructions.html) , [White Sharks(AU)](https://goo.gl/LMqjD2) |
+[kingdom](#kingdom) | Kingdom to which this species belongs. Can be important for disambiguation in some cases. |
+[taxonRank](#taxonrank) | The accuracy to which this taxon has been identified. Ideally `species` |
+[coordinateUncertaintyInMeters](#coordinateuncertaintyinmeters) | Share, if known, how accurately your capture location was measured. |
 
 
 
