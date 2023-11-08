@@ -169,13 +169,12 @@ eventDate | Date of the first detection at a receiver location of this individua
 decimalLatitude & decimalLongitude | Location of the detecting receiver's deployment.
 geodeticDatum | What coordinate reference system to use when locating the deployment event using the `decimalLatitude` and `decimalLongitude`. Prefer EPSG:4326
 [dataGeneralizations](#dataGeneralizations) | How the data were summarized, in this example `subsampled by hour: first of # record(s)`| 
-[coordinateUncertaintyInMeters](#coordinateUncertaintyInMeters) | set to 1000 representing a rough estimate of maximum range of acoustic detections, not instrument-specific. Can be expanded in cases where contributors do not provide fully-accurate locations for their instrument deployments (e.g. networks that round their lat/lon to 2 decimal places before publication will have a larger `coordinateUncertainty` for their contributed detections)
+[coordinateUncertaintyInMeters](#coordinateUncertaintyInMeters) | In this example, set to 1000 representing a rough estimate of maximum range of acoustic detections, not instrument-specific. Can be expanded in cases where contributors do not provide fully-accurate locations for their instrument deployments (e.g. networks that round their lat/lon to 2 decimal places before publication will have a larger `coordinateUncertainty` for their contributed detections), or contracted (where range testing has placed the detection range for a given tag and power level to a shorter range) by information provided by the researcher or array operator.
 [scientificName](#scientificname) | Required |
 [scientificNameID](#scientificnameid) | URN denoting the authority from which the species identification is derived, and an identifier for that species. e.g.: `urn:lsid:marinespecies.org:taxname:105801` for Blue Shark |
 [samplingProtocol](#samplingprotocol) | Link, preferably a DOI, of a description of the capture and tagging methods used for equipping the animal with tracking information. E.g. [White Sharks (US)](https://www.nefsc.noaa.gov/nefsc/Narragansett/sharks/instructions.html) , [White Sharks(AU)](https://goo.gl/LMqjD2) |
 [kingdom](#kingdom) | Kingdom to which this species belongs. Can be important for disambiguation in some cases. |
 [taxonRank](#taxonrank) | The accuracy to which this taxon has been identified. Ideally `species` |
-[coordinateUncertaintyInMeters](#coordinateuncertaintyinmeters) | Share, if known, how accurately your capture location was measured. |
 
 Note that we do not include measurements, including lifestage and sex, in the occurrence records for machine observations. Measurements are not valid except at the time of the occurrence at which they were measured. 
 
