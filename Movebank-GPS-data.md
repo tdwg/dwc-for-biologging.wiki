@@ -12,8 +12,6 @@ Deployments (animal+tag associations) are parent events, with tag attachment (a 
 
 We recommend using the "movepub" R package, which was developed in collaboration with Movebank and GBIF. Its [`write_dwc()`](https://inbo.github.io/movepub/reference/write_dwc.html) function automatically transforms (Frictionless) Movebank data to Darwin Core and EML (see also [tutorial](https://inbo.github.io/movepub/articles/movepub.html)).
 
-For transformations outside of R, use and adapt the [SQL](https://github.com/inbo/movepub/blob/main/inst/sql/dwc_occurrence.sql) used by the function.
-
 ## Example
 
 _O_ASSEN - Eurasian oystercatchers (Haematopus ostralegus, Haematopodidae) breeding in Assen (the Netherlands)_ is a bird tracking dataset published by the Research Institute for Nature and Forest (INBO). The original dataset contains reference, GPS and acceleration data for 6 individuals.
