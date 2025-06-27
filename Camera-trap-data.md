@@ -10,11 +10,11 @@ Deployments (of camera traps) are parent events, with observations (machine obse
 
 ## Implementation
 
-We recommend using the "camtraptor" R package, which was developed in collaboration with John Wieczorek and GBIF. Its [`write_dwc()`](https://inbo.github.io/camtraptor/reference/write_dwc.html) function automatically transforms a Camtrap DP to Darwin Core. A [`write_eml()`](https://inbo.github.io/camtraptor/reference/write_eml.html) function is also available.
+We recommend using the "camtrapdp" R package, which was developed in collaboration with John Wieczorek and GBIF. Its [`write_dwc()`](https://inbo.github.io/camtrapdp/reference/write_dwc.html) function automatically transforms a Camtrap DP to Darwin Core. A [`write_eml()`](https://inbo.github.io/camtrapdp/reference/write_eml.html) function is also available.
 
 ## Example
 
 _MICA - Muskrat and coypu camera trap observations in Belgium, the Netherlands and Germany_ is a camera trap dataset published by the Research Institute for Nature and Forest (INBO). The original dataset contains over 1k deployments, 2.5M media and 129k observations (many not of animals).
 
-- [Derived Darwin Core dataset](https://ipt.inbo.be/resource?r=mica-agouti-occurrences), created with the camtraptor R package `write_dwc()` and `write_eml()` function.
-- [Dataset on GBIF](https://www.gbif.org/dataset/8a5cbaec-2839-4471-9e1d-98df301095dd)
+- [Dataset on IPT](https://ipt.inbo.be/resource?r=mica-agouti): Camtrap DP.
+- [Dataset on GBIF](https://www.gbif.org/dataset/8a5cbaec-2839-4471-9e1d-98df301095dd): Darwin Core Archive, created with camtrapdp as part of the GBIF processing pipeline.
